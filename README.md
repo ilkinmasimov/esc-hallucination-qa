@@ -2,7 +2,9 @@
 
 **Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization**
 
-This repository contains the code, data artefacts, and frozen experimental results accompanying the master's thesis on detecting and correcting hallucinations in guideline-grounded medical question answering, built at Harbin Institute of Technology (Shenzhen).
+[![arXiv](https://img.shields.io/badge/arXiv-2611.34427-b31b1b.svg)](https://arxiv.org/abs/2611.34427)
+
+This repository contains the code, data artefacts, and frozen experimental results accompanying the paper and master's thesis on detecting and correcting hallucinations in guideline-grounded medical question answering, built at Harbin Institute of Technology (Shenzhen).
 
 ## Overview
 
@@ -79,10 +81,12 @@ $35.42 pipeline (OpenAI) + $6.34 second-verifier study + $10.06 dataset construc
 
 ## Citation
 
-If you use this dataset, pipeline, or audit methodology, please cite the thesis:
+If you use this dataset, pipeline, or audit methodology, please cite the paper:
 
 ```
-Ilkin Masimov. Mitigating Hallucinations in Medical Question Answering on ESC
-Cardiology Guidelines: Evaluation and Retrieval Optimization. Master's thesis,
-Harbin Institute of Technology, Shenzhen, 2026.
+Ilkin Masimov, Rufana Baghirli, Muhammad Rashid. Mitigating Hallucinations in
+Medical Question Answering on ESC Cardiology Guidelines: Evaluation and
+Retrieval Optimization. arXiv preprint arXiv:2611.34427, 2026.
 ```
+
+arXiv page: https://arxiv.org/abs/2611.34427
