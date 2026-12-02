@@ -1,0 +1,6 @@
+metric,value
+total_claims,2053
+verifier_flagged,22
+judge_confirmed_errors,13
+error_answers,13
+error_answer_rate,0.0813
